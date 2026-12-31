@@ -61,6 +61,8 @@ Full 3D worlds, a cast of characters, animals and all the emotions are in the pa
 
 ## Licence
 
-The code is free to use, change and share, also for videos you earn money with (MIT). The grass and sky pictures are free too, see [CREDITS.md](CREDITS.md).
+The skill is free to use and to change for your own work and for client work. The videos you make are yours, and you can earn money with them. Please don't sell the skill, give out copies or upload it somewhere else. To share it, send people the link to this page. The full text is in [LICENSE](LICENSE).
+
+The grass and sky pictures come from Poly Haven and are free for any use, see [CREDITS.md](CREDITS.md).
 
 The videos are made with [Remotion](https://remotion.dev). It is free for individuals and companies of up to three people. Bigger companies need a [Remotion licence](https://remotion.dev/license).
